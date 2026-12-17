@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build outputs
+build/
+dist/
+functions/lib/
+functions/data/
+coverage/
+
+# Environment & Secrets (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Runtime caches, Firebase local state & browser debug artifacts
+data/embedding-cache.json
+.firebase/
+.playwright-cli/
+.aistudio/
+*.log
+.DS_Store

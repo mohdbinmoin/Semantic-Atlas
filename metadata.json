@@ -1,0 +1,6 @@
+{
+  "name": "Semantic Atlas",
+  "description": "22 languages. Countless meanings. One semantic universe. Interactive 3D scientific visualization of BharatGen Param 2 multilingual embeddings across India's 22 scheduled languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

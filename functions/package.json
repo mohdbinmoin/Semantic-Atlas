@@ -1,0 +1,23 @@
+{
+  "name": "semantic-atlas-functions",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Firebase Cloud Functions v2 backend proxy for BharatGen Param 2 Embedding",
+  "main": "lib/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "build": "mkdir -p data && cp ../data/semantic-atlas-corpus.json data/semantic-atlas-corpus.json && tsc",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase-functions": "^6.3.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2"
+  }
+}
